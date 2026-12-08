@@ -69,6 +69,18 @@
     - jordan@jwillikers.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tone
+  visiblename: tone
+  version: 0.2.5
+  origversion: null
+  status: newest
+  summary: Cross platform utility to dump and modify audio metadata for a wide variety of formats
+  maintainers:
+    - supermanitu@gmail.com
+    - jordan@jwillikers.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: tone
   visiblename: tone
